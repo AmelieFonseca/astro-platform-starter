@@ -1,0 +1,171 @@
+---
+---
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acesso VIP Confirmado | Amélie Fonseca</title>
+  <style>
+    :root{
+      --gold:#ffd36b;
+      --gold-hover:#ffe09c;
+      --dark:#060606;
+      --light:#fefefe;
+      --accent:#a97fff;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      background:radial-gradient(circle at 20% 20%, #0d0d0d 0%, #000 100%);
+      color:var(--light);
+      display:flex;align-items:center;justify-content:center;
+      min-height:100vh;text-align:center;
+      padding:2rem 1rem;
+    }
+    .container{max-width:900px;width:100%}
+    h1{
+      font-family:Georgia,serif;
+      font-size:clamp(2rem,5vw,3rem);
+      background:linear-gradient(90deg,var(--gold),#fff);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      line-height:1.1;margin-bottom:.6rem;
+    }
+    .headline-sub{
+      display:block;
+      font-size:1.1rem;
+      opacity:.8;
+      margin-top:.4rem;
+    }
+    .sub{
+      font-size:1.1rem;
+      opacity:.95;
+      margin-bottom:1.25rem;
+    }
+    .sub span{
+      display:block;
+      opacity:.8;
+      margin-top:.35rem;
+    }
+    .badge{
+      display:inline-flex;align-items:center;gap:.5rem;
+      background:rgba(255,255,255,.07);
+      border:1px solid rgba(255,255,255,.15);
+      padding:.7rem 1.4rem;
+      border-radius:999px;
+      font-size:.95rem;
+      font-weight:600;
+      color:var(--gold);
+      backdrop-filter:blur(4px);
+      margin:1.4rem 0 1.8rem;
+    }
+    .badge::before{content:"🔒";}
+    p.confirm{
+      font-size:1.05rem;
+      margin-bottom:1.2rem;
+      opacity:.9;
+    }
+    .btn{
+      display:inline-block;
+      margin-top:.3rem;
+      padding:1rem 2rem;
+      font-size:1.1rem;
+      font-weight:800;
+      color:#121212;
+      background:linear-gradient(90deg,var(--gold),var(--gold-hover));
+      border:none;border-radius:999px;
+      cursor:pointer;
+      text-decoration:none;
+      transition:all .25s;
+      box-shadow:0 0 25px rgba(255,211,107,.25);
+    }
+    .btn:hover{
+      transform:scale(1.05);
+      box-shadow:0 0 35px rgba(255,211,107,.55);
+    }
+
+    /* social proof */
+    h2.proof-title{
+      font-size:1.1rem;
+      margin-top:2.5rem;
+      margin-bottom:1rem;
+      opacity:.9;
+      font-weight:600;
+    }
+    .social-proof{
+      display:grid;gap:1rem;margin-bottom:2rem;
+    }
+    @media(min-width:640px){.social-proof{grid-template-columns:repeat(2,1fr)}}
+    @media(min-width:900px){.social-proof{grid-template-columns:repeat(3,1fr)}}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:14px;
+      padding:1rem 1.2rem;
+      text-align:left;
+      font-style:italic;
+      font-size:.97rem;
+      position:relative;
+      transition:all .25s;
+    }
+    .card:hover{border-color:var(--gold);transform:translateY(-2px);}
+    .card::before{
+      content:""";
+      position:absolute;
+      top:-.2rem;left:.6rem;
+      font-size:2rem;
+      opacity:.25;
+    }
+    .card small{display:block;margin-top:.5rem;opacity:.65;font-style:normal}
+
+    footer{
+      margin-top:2.5rem;
+      font-size:.85rem;
+      opacity:.75;
+      line-height:1.6;
+    }
+    footer .cta{
+      margin-top:1rem;
+      display:block;
+      font-size:.9rem;
+      opacity:.85;
+    }
+  </style>
+  <base target="_blank" />
+</head>
+<body>
+  <div class="container">
+    <h1>Parabéns — agora você faz parte do lado de dentro.</h1>
+    <span class="headline-sub">Pouquíssimos têm acesso ao que está prestes a ver.</span>
+
+    <p class="sub">Aqui acontecem os bastidores e os momentos que nunca vão pro público.
+      <span>Bem-vindo ao espaço sem cortes e sem filtros.</span>
+    </p>
+
+    <div class="badge">Acesso VIP Confirmado</div>
+
+    <p class="confirm">Tudo certo! Seu acesso foi liberado ✅<br>
+    Clique abaixo e veja o que já está rolando agora.</p>
+
+    <a class="btn" href="https://t.me/+gElOlJJmpwpiMWZh">Entrar agora no Grupo VIP →</a>
+
+    <h2 class="proof-title">💬 O que dizem os membros</h2>
+
+    <div class="social-proof">
+      <div class="card">Valeu cada centavo.<small>— A., assinante</small></div>
+      <div class="card">Nem acredito que era real.<small>— J., membro VIP</small></div>
+      <div class="card">Conteúdo surreal. Zero comparação com o que vai pro Instagram.<small>— L., seguidor antigo</small></div>
+    </div>
+
+    <footer>
+      <p><strong>Exclusivo:</strong> pouquíssimas pessoas têm acesso ao que você acabou de liberar.<br>
+      Agora você está realmente do lado de dentro — sem cortes e sem filtro.</p>
+
+      <span class="cta">🔔 <span style="opacity:0.8;">Ative as notificações do perfil oficial — as próximas surpresas chegam por lá primeiro.</span></span>
+    </footer>
+  </div>
+</body>
+</html>
